@@ -454,3 +454,10 @@ Find integer square root of a number
 🚀 One-Line Idea
 
 👉 “Check middle → decide direction → repeat”
+
+## Observations
+
+- Basic prompts give generic output
+- Structured prompts give better clarity
+- Adding constraints improves usefulness
+- Iterative prompting improves quality significantly
