@@ -1,4 +1,7 @@
-Response 1 :- 🧠 Real-Life Analogy: Finding a Name in a Dictionary
+# Binary Search AI Generated Content
+## Concept Explanation:-
+
+Real-Life Analogy: Finding a Name in a Dictionary
 
 Imagine you want to find the word “Mango” in a dictionary.
 
@@ -42,11 +45,10 @@ Binary search → cuts half every time
 ✔ The list must be sorted
 Otherwise, Binary Search won’t work.
 
-🧩 Simple Code (C++)
-code -
-int binarySearch(int arr[], int n, int target) {
-    int left = 0, right = n - 1;
+Simple code -
 
+    int binarySearch(int arr[], int n, int target) {
+    int left = 0, right = n - 1;
     while (left <= right) {
         int mid = (left + right) / 2;
 
@@ -59,7 +61,9 @@ int binarySearch(int arr[], int n, int target) {
     }
 
     return -1; // not found
-}
-🎯 One-line Summary
+    }
+One-line Summary
 
-👉 Binary Search = “Check middle → eliminate half → repeat”
+👉 Binary Search = “Check middle → eliminate half → repeat”    
+
+**Note:** The response included code even though it was not explicitly asked. This shows that basic prompts may generate unstructured or extra information.
