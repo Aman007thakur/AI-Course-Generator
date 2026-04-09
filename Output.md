@@ -161,7 +161,7 @@ Repeatedly divides search space into half
 Extremely efficient → O(log n)
 Watch out for edge cases & overflow
 
-##Code:-C++ Code:
+## Code:-C++ Code:
 Binary Search (Iterative)
 
      #include <iostream>
@@ -336,3 +336,121 @@ Search in range [0, x] using binary search
 
 Search space problems (like square root)
 Optimization problems (minimum/maximum value)
+
+## Improved Output:-
+Here’s a complete, beginner-friendly guide to Binary Search in a clean structure 👇
+
+🔍 Binary Search
+🧠 1. Simple Explanation
+
+Binary Search is a fast way to find an element in a sorted array
+Instead of checking one by one, it:
+👉 checks the middle element
+👉 then removes half of the data
+
+📌 Rule: Array must be sorted
+
+📖 2. Real-Life Analogy
+
+Imagine finding a word in a dictionary:
+
+You open the book in the middle
+If your word comes after, go to the right half
+If it comes before, go to the left half
+Repeat until you find it
+
+👉 Each time you cut the search area in half
+
+⚙️ 3. Step-by-Step Algorithm
+Set:
+left = 0
+right = n - 1
+While left <= right:
+
+Find middle:
+
+mid = left + (right - left) / 2
+Compare:
+If arr[mid] == target → ✅ return index
+If arr[mid] < target → move right
+→ left = mid + 1
+If arr[mid] > target → move left
+→ right = mid - 1
+If not found → return -1
+🔄 4. Dry Run Example
+
+Array: [2, 5, 8, 12, 16, 23, 38]
+Target: 16
+
+Step 1:
+left = 0, right = 6
+mid = 3 → value = 12
+👉 16 > 12 → go right → left = 4
+Step 2:
+left = 4, right = 6
+mid = 5 → value = 23
+👉 16 < 23 → go left → right = 4
+Step 3:
+left = 4, right = 4
+mid = 4 → value = 16
+👉 ✅ Found!
+
+5. C++ Code
+
+       #include <iostream>
+       using namespace std;
+
+       int binarySearch(int arr[], int n, int target) {
+       int left = 0;
+       int right = n - 1;
+
+       while (left <= right) {
+        // Safe middle calculation
+        int mid = left + (right - left) / 2;
+
+        if (arr[mid] == target)
+            return mid;
+
+        else if (arr[mid] < target)
+            left = mid + 1;
+
+        else
+            right = mid - 1;
+       }
+
+       return -1; // not found
+       }
+
+       int main() {
+       int arr[] = {2, 5, 8, 12, 16, 23, 38};
+       int n = sizeof(arr) / sizeof(arr[0]);
+       int target = 16;
+
+       int result = binarySearch(arr, n, target);
+
+       if (result != -1)
+        cout << "Found at index: " << result;
+       else
+        cout << "Not found";
+       }
+ 6. Practice Questions
+
+1. Basic Search
+Find target in sorted array
+Return index or -1
+2. First Occurrence
+Find first position of element in duplicates
+3. Last Occurrence
+Find last position of element
+4. Count Occurrences
+Count how many times element appears
+5. Square Root (Binary Search on Answer)
+Find integer square root of a number
+🎯 7. Summary
+✔ Works only on sorted arrays
+✔ Divide search space into half each time
+✔ Time Complexity: O(log n)
+✔ Very important for coding interviews
+🚀 One-Line Idea
+
+👉 “Check middle → decide direction → repeat”
